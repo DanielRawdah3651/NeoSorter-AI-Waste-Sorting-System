@@ -26,7 +26,7 @@ According to EPA and municipal data, over 25% of recyclable material is sent to 
   <tr>
     <td align="center">
       <img width="380" alt="Dimensioned engineering drawing of the Sustain-A-Bin Mk3 receptacle" src="NeoSorter_Portfolio_Assets/images/fig7_innovation_award.png" /><br />
-      <sub><b>Fig. 3.</b> Engineering drawing for the Sustain-A-Bin Mk3 receptacle, including orthographic views and principal dimensions.</sub>
+      <sub><b>Fig. 2.</b> Engineering drawing for the Sustain-A-Bin Mk3 receptacle, including orthographic views and principal dimensions.</sub>
     </td>
   </tr>
 </table>
@@ -52,22 +52,12 @@ NeoSorter was co-founded by engineering and business students at Manhattan Unive
 
 <p align="center">
   <img width="700" alt="Collage documenting support from local community members and businesses" src="NeoSorter_Portfolio_Assets/images/fig5_sorting_mechanism_detail.png" /><br />
-  <sub><b>Fig. 2.</b> Community outreach collage documenting conversations and support from local businesses and community members.</sub>
+  <sub><b>Fig. 3.</b> Community outreach collage documenting conversations and support from local businesses and community members.</sub>
 </p>
 
 <p align="center">
   <img width="760" alt="NeoSorter team organizational chart" src="NeoSorter_Portfolio_Assets/images/fig4_team_and_hardware.png" /><br />
-  <sub><b>Fig. 3.</b> Team organization chart showing the Electrical and Computer Engineering, Mechanical Engineering, and Business and Finance groups.</sub>
-</p>
-
-<p align="center">
-  <img width="760" alt="NeoSorter team organizational chart" src="NeoSorter_Portfolio_Assets/images/fig4_team_and_hardware.png" /><br />
-  <sub><b>Fig. 3.</b> Team organization chart showing the Electrical and Computer Engineering, Mechanical Engineering, and Business and Finance groups.</sub>
-</p>
-
-<p align="center">
-  <img width="640" alt="Collage documenting support from local community members and businesses" src="NeoSorter_Portfolio_Assets/images/fig5_sorting_mechanism_detail.png" /><br />
-  <sub><b>Fig. 4.</b> Community outreach collage documenting conversations and support from local businesses and community members.</sub>
+  <sub><b>Fig. 4.</b> Team organization chart showing the Electrical and Computer Engineering, Mechanical Engineering, and Business and Finance groups.</sub>
 </p>
 
 - **Electrical & Computer Engineering:** Led by Daniel Rawdah; responsible for sensor selection, embedded Arduino/Raspberry Pi programming, vision model training, power management, and PCB schematic design.
