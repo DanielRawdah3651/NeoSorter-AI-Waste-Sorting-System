@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <img width="620" alt="NeoSorter Team with Competition Checks at 5th Annual Battle of the Bronx" src="NeoSorter_Portfolio_Assets/images/fig1_neosorter_prototype_cad.png" /><br />
+  <img width="620" alt="NeoSorter team members holding competition award checks" src="NeoSorter_Portfolio_Assets/images/fig1_neosorter_prototype_cad.png" /><br />
   <sub><b>Fig. 1.</b> NeoSorter team winning <b>$2,000 Third Place</b> and <b>$1,000 Fan Favorite</b> at the 5th Annual Battle of the Bronx (Fordham University & Manhattan University), contributing to <b>$4,500</b> total in non-dilutive innovation grants.</sub>
 </p>
 
@@ -25,12 +25,8 @@ According to EPA and municipal data, over 25% of recyclable material is sent to 
 <table align="center">
   <tr>
     <td align="center">
-      <img width="480" alt="Competition Presentation Slide" src="NeoSorter_Portfolio_Assets/images/fig4_team_and_hardware.png" /><br />
-      <sub><b>Fig. 2.</b> Competition presentation highlighting the municipal recycling crisis, our autonomous solution, and validation milestones.</sub>
-    </td>
-    <td align="center">
-      <img width="380" alt="Original Project Milestone" src="NeoSorter_Portfolio_Assets/images/fig7_innovation_award.png" /><br />
-      <sub><b>Fig. 3.</b> Original project branding and award milestone (incubated as Sustain-A-Bin).</sub>
+      <img width="380" alt="Dimensioned engineering drawing of the Sustain-A-Bin Mk3 receptacle" src="NeoSorter_Portfolio_Assets/images/fig7_innovation_award.png" /><br />
+      <sub><b>Fig. 3.</b> Engineering drawing for the Sustain-A-Bin Mk3 receptacle, including orthographic views and principal dimensions.</sub>
     </td>
   </tr>
 </table>
@@ -55,8 +51,23 @@ According to EPA and municipal data, over 25% of recyclable material is sent to 
 NeoSorter was co-founded by engineering and business students at Manhattan University. As **Co-Founder & Head of Electrical & Computer Engineering**, Daniel Rawdah led the technical division and organized the startup into three functional pillars:
 
 <p align="center">
-  <img width="640" alt="NeoSorter Teams Slide" src="NeoSorter_Portfolio_Assets/images/fig5_sorting_mechanism_detail.png" /><br />
-  <sub><b>Fig. 4.</b> NeoSorter team organizational slide detailing the leadership and responsibilities across Electrical & Computer Engineering, Mechanical Engineering, and Business.</sub>
+  <img width="700" alt="Collage documenting support from local community members and businesses" src="NeoSorter_Portfolio_Assets/images/fig5_sorting_mechanism_detail.png" /><br />
+  <sub><b>Fig. 2.</b> Community outreach collage documenting conversations and support from local businesses and community members.</sub>
+</p>
+
+<p align="center">
+  <img width="760" alt="NeoSorter team organizational chart" src="NeoSorter_Portfolio_Assets/images/fig4_team_and_hardware.png" /><br />
+  <sub><b>Fig. 3.</b> Team organization chart showing the Electrical and Computer Engineering, Mechanical Engineering, and Business and Finance groups.</sub>
+</p>
+
+<p align="center">
+  <img width="760" alt="NeoSorter team organizational chart" src="NeoSorter_Portfolio_Assets/images/fig4_team_and_hardware.png" /><br />
+  <sub><b>Fig. 3.</b> Team organization chart showing the Electrical and Computer Engineering, Mechanical Engineering, and Business and Finance groups.</sub>
+</p>
+
+<p align="center">
+  <img width="640" alt="Collage documenting support from local community members and businesses" src="NeoSorter_Portfolio_Assets/images/fig5_sorting_mechanism_detail.png" /><br />
+  <sub><b>Fig. 4.</b> Community outreach collage documenting conversations and support from local businesses and community members.</sub>
 </p>
 
 - **Electrical & Computer Engineering:** Led by Daniel Rawdah; responsible for sensor selection, embedded Arduino/Raspberry Pi programming, vision model training, power management, and PCB schematic design.
@@ -69,12 +80,12 @@ To validate the autonomous point-of-disposal sorting concept, two functional ben
 <table align="center">
   <tr>
     <td align="center">
-      <img width="420" alt="Proof of Concept #1 - Real-Time Sorting" src="NeoSorter_Portfolio_Assets/images/fig3_proof_of_concept_2.jpg" /><br />
-      <sub><b>Fig. 5 (Proof of Concept #1).</b> Real-time sorting demonstration discriminating between paper products and plastic recyclable containers.</sub>
+      <img width="420" alt="Red-framed NeoSorter benchtop prototype" src="NeoSorter_Portfolio_Assets/images/fig3_proof_of_concept_2.jpg" /><br />
+      <sub><b>Fig. 5 (Proof of Concept #1).</b> Photograph of the red-framed benchtop prototype, showing its intake area and illuminated internal test area.</sub>
     </td>
     <td align="center">
-      <img width="340" alt="Proof of Concept #2 - Benchtop Test Setup" src="NeoSorter_Portfolio_Assets/images/fig2_proof_of_concept_1.png" /><br />
-      <sub><b>Fig. 6 (Proof of Concept #2).</b> Benchtop testing apparatus showing the Arduino Uno, breadboard wiring, servos, and HuskyLens sensor.</sub>
+      <img width="340" alt="NeoSorter benchtop prototype displayed beside its design and components poster" src="NeoSorter_Portfolio_Assets/images/fig2_proof_of_concept_1.png" /><br />
+      <sub><b>Fig. 6 (Proof of Concept #2).</b> Benchtop prototype displayed beside a project poster describing its design components and intended recycling benefits.</sub>
     </td>
   </tr>
 </table>
@@ -89,8 +100,8 @@ NeoSorter employs a decoupled "brain and muscle" hardware topology to ensure rel
 Following successful benchtop testing, the team engineered a modular standalone receptacle enclosure:
 
 <p align="center">
-  <img width="260" alt="Full NeoSorter Prototype Receptacle CAD" src="NeoSorter_Portfolio_Assets/images/fig6_circuitry_breadboard.png" /><br />
-  <sub><b>Fig. 7.</b> 3D CAD rendering of the full NeoSorter bin prototype, featuring an optical intake hopper and dual-stream internal bins slated for university campus deployment.</sub>
+  <img width="260" alt="3D CAD rendering of the NeoSorter dual-stream receptacle enclosure" src="NeoSorter_Portfolio_Assets/images/fig6_circuitry_breadboard.png" /><br />
+  <sub><b>Fig. 7.</b> 3D CAD rendering of the proposed NeoSorter receptacle enclosure, showing the upper intake housing and two collection compartments.</sub>
 </p>
 
 ## Future Roadmap
