@@ -5,18 +5,10 @@
   <b>Status: Patent Pending</b> · Total Innovation Grants & Awards: <b>$4,500</b>
 </p>
 
-<table align="center">
-  <tr>
-    <td align="center">
-      <img width="380" alt="NeoSorter Prototype Rendering" src="NeoSorter_Portfolio_Assets/images/fig1_neosorter_prototype_cad.png" /><br />
-      <sub><b>Fig. 1.</b> Full enclosure CAD rendering featuring optical classification chamber, diverter chute, and segregated receptacle bins.</sub>
-    </td>
-    <td align="center">
-      <img width="380" alt="NeoSorter Proof of Concept Benchtop Testing" src="NeoSorter_Portfolio_Assets/images/fig2_proof_of_concept_1.png" /><br />
-      <sub><b>Fig. 2.</b> Functional benchtop prototype discriminating paper from plastic with embedded vision and servo actuation.</sub>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img width="680" alt="NeoSorter Team Winning Innovation Challenge with Competition Award Checks" src="NeoSorter_Portfolio_Assets/images/fig5_sorting_mechanism_detail.png" /><br />
+  <sub><b>Fig. 1.</b> NeoSorter co-founders awarded <b>$4,500</b> across collegiate innovation and pitch challenges at Manhattan University and Fordham University.</sub>
+</p>
 
 ---
 
@@ -31,8 +23,8 @@ According to EPA and municipal data, over 25% of recyclable material is sent to 
 - **Functional Proof of Concept:** Built and validated working hardware prototypes demonstrating real-time distinction between paper products and plastic containers with zero manual intervention.
 
 <p align="center">
-  <img width="460" alt="Innovation Award" src="NeoSorter_Portfolio_Assets/images/fig7_innovation_award.png" /><br />
-  <sub><b>Fig. 3.</b> Innovation award milestone supporting NeoSorter prototype development.</sub>
+  <img width="500" alt="Innovation Award and Branding" src="NeoSorter_Portfolio_Assets/images/fig7_innovation_award.png" /><br />
+  <sub><b>Fig. 2.</b> Innovation challenge award certificate and project milestone (originally incubated as Sustain-A-Bin).</sub>
 </p>
 
 | Dimension | Specification |
@@ -44,51 +36,54 @@ According to EPA and municipal data, over 25% of recyclable material is sent to 
 | Enclosure Integration | Modular drop-in intake unit compatible with standard commercial dual/triple receptacles |
 
 ## Contents
+- [Proof of Concept Hardware](#proof-of-concept-hardware)
 - [System Architecture](#system-architecture)
-- [Hardware & Actuation](#hardware--actuation)
-- [Proof of Concept Testing](#proof-of-concept-testing)
+- [Next-Generation Prototype Design](#next-generation-prototype-design)
 - [Team & Multidisciplinary Leadership](#team--multidisciplinary-leadership)
 - [Future Roadmap](#future-roadmap)
 - [Intellectual Property Notice](#intellectual-property-notice)
 
-## System Architecture
-NeoSorter employs a decoupled "brain and muscle" hardware topology to ensure reliable real-time sensor processing without delaying mechanical actuation:
+## Proof of Concept Hardware
+To validate the autonomous point-of-disposal sorting concept, two iterative functional benchtop prototypes were built and evaluated:
 
 <table align="center">
   <tr>
     <td align="center">
-      <img width="380" alt="Sorting Mechanism Detail" src="NeoSorter_Portfolio_Assets/images/fig5_sorting_mechanism_detail.png" /><br />
-      <sub><b>Fig. 4.</b> Custom 3D-printed servo flipper mechanism tested on sorting chutes.</sub>
+      <img width="380" alt="Proof of Concept #1 - Real-Time Sorting" src="NeoSorter_Portfolio_Assets/images/fig3_proof_of_concept_2.jpg" /><br />
+      <sub><b>Fig. 3 (Proof of Concept #1).</b> Real-time optical sorting test discriminating between paper products and plastic containers.</sub>
     </td>
     <td align="center">
-      <img width="380" alt="Circuitry and Breadboard Wiring" src="NeoSorter_Portfolio_Assets/images/fig6_circuitry_breadboard.png" /><br />
-      <sub><b>Fig. 5.</b> Embedded control circuitry, breadboard prototyping, and servo power distribution.</sub>
+      <img width="380" alt="Proof of Concept #2 - Benchtop Test Setup" src="NeoSorter_Portfolio_Assets/images/fig2_proof_of_concept_1.png" /><br />
+      <sub><b>Fig. 4 (Proof of Concept #2).</b> Benchtop testing apparatus featuring Arduino Uno, breadboard wiring, servos, and HuskyLens sensor.</sub>
     </td>
   </tr>
 </table>
 
+## System Architecture
+NeoSorter employs a decoupled "brain and muscle" hardware topology to ensure reliable real-time sensor processing without delaying mechanical actuation:
+
+<p align="center">
+  <img width="460" alt="Hardware Circuitry and Actuation" src="NeoSorter_Portfolio_Assets/images/fig1_neosorter_prototype_cad.png" /><br />
+  <sub><b>Fig. 5.</b> Embedded control circuitry, breadboard jumper connections, and servo power distribution.</sub>
+</p>
+
 - **Intelligent Vision ("The Brain"):** Prototype v1 utilizes a **HuskyLens AI camera** trained on material surface textures and shapes. v2 incorporates an onboard **Raspberry Pi 4** running a lightweight, custom-quantized **YOLO** model for broader multi-class classification and robustness against crumpled or soiled containers.
 - **Embedded Motor Control ("The Muscle"):** An **Arduino Uno** handles closed-loop PWM servo actuation, intake limit switches, and LCD user feedback displays, communicating with the vision computer over a lightweight serial protocol.
 
-## Proof of Concept Testing
-In benchtop evaluation, items were fed into the optical classification stage to verify servo response latency and diversion accuracy:
+## Next-Generation Prototype Design
+Following successful benchtop proof-of-concept sorting, the team engineered a modular standalone receptacle enclosure:
 
 <p align="center">
-  <img width="540" alt="Proof of Concept Testing" src="NeoSorter_Portfolio_Assets/images/fig3_proof_of_concept_2.jpg" /><br />
-  <sub><b>Fig. 6.</b> Material discrimination test sorting between paper waste and plastic recyclable containers.</sub>
+  <img width="260" alt="Full NeoSorter Prototype Receptacle CAD" src="NeoSorter_Portfolio_Assets/images/fig6_circuitry_breadboard.png" /><br />
+  <sub><b>Fig. 6.</b> 3D CAD design of the full NeoSorter bin prototype, featuring an optical intake hopper and dual-stream internal bins slated for campus deployment.</sub>
 </p>
-
-## Hardware & Actuation
-- **Sensor Array:** Onboard optical camera, intake break-beam proximity sensors, and status indicator LEDs.
-- **Mechanical Diverter:** Custom 3D-printed dual-axis deflection paddles designed to direct items ranging from lightweight paper sheets to 1-liter plastic bottles into segregated compartments.
-- **Power Architecture:** Regulated 5V/12V dual-rail supply isolating high-draw servo inductive transients from sensitive logic microcontrollers.
 
 ## Team & Multidisciplinary Leadership
 NeoSorter was co-founded by engineering and business students at Manhattan University. As **Co-Founder & Head of Electrical & Computer Engineering**, Daniel Rawdah led the technical division and organized the cross-functional startup structure:
 
 <p align="center">
-  <img width="540" alt="NeoSorter Team Presentation" src="NeoSorter_Portfolio_Assets/images/fig4_team_and_hardware.png" /><br />
-  <sub><b>Fig. 7.</b> NeoSorter team demonstrating hardware prototypes at university pitch challenges.</sub>
+  <img width="560" alt="Pitch Competition Presentation Slide" src="NeoSorter_Portfolio_Assets/images/fig4_team_and_hardware.png" /><br />
+  <sub><b>Fig. 7.</b> Innovation challenge pitch presentation outlining the problem, target market, and autonomous sorting technology.</sub>
 </p>
 
 - **Electrical & Computer Engineering:** Led by Daniel Rawdah; responsible for sensor selection, embedded Arduino/Raspberry Pi programming, vision model training, power management, and PCB schematic design.
