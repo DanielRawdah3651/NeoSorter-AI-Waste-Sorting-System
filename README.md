@@ -1,26 +1,25 @@
-<h1 align="center">NeoSorter: AI-Powered Autonomous Waste & Recycling Sorting System</h1>
+<h1 align="center">NeoSorter: AI-Powered Waste & Recycling Sorting System</h1>
 
 <p align="center">
   <b>Co-Founder & Head of Electrical & Computer Engineering</b> · Manhattan University<br />
-  <b>Status: Patent Pending</b> · Total Innovation Grants & Awards: <b>$4,500</b>
+  <b>Status: Early-stage prototype</b> · Total Innovation Grants & Awards: <b>$4,500</b>
 </p>
 
 <p align="center">
   <img width="620" alt="NeoSorter team members holding competition award checks" src="NeoSorter_Portfolio_Assets/images/fig1_neosorter_prototype_cad.png" /><br />
-  <sub><b>Fig. 1.</b> NeoSorter team winning <b>$2,000 Third Place</b> and <b>$1,000 Fan Favorite</b> at the 5th Annual Battle of the Bronx (Fordham University & Manhattan University), contributing to <b>$4,500</b> total in non-dilutive innovation grants.</sub>
+  <sub><b>Fig. 1.</b> NeoSorter team winning <b>$2,000 Third Place</b> and <b>$1,000 Fan Favorite</b> at the 5th Annual Battle of the Bronx (Fordham University & Manhattan University), contributing to <b>$4,500</b> total in innovation grants.</sub>
 </p>
 
 ---
 
 ## Overview
-**NeoSorter Engineering** is a patent-pending cleantech startup founded at Manhattan University. We design and manufacture autonomous, point-of-disposal waste sorting systems that eliminate human sorting errors, prevent recycling stream contamination, and optimize municipal waste processing using onboard computer vision and embedded mechanical actuation.
+**NeoSorter Engineering** is a cleantech startup founded at Manhattan University. We are developing point-of-disposal waste sorting systems that aim to reduce recycling contamination by using onboard computer vision and embedded mechanical actuation.
 
-According to EPA and municipal data, over 25% of recyclable material is sent to landfills due to point-of-disposal cross-contamination, while manual recycling sorting centers face severe occupational hazards and high operational costs. NeoSorter solves this problem at the receptacle level: when waste is dropped into the intake chute, an onboard vision sensor classifies the material (paper, plastic, landfill) within fractions of a second and directs an automated multi-position diverter to deposit the item into its appropriate bin.
+The concept works at the receptacle level: when waste is dropped into the intake chute, a vision sensor classifies the material (paper, plastic, landfill) and an automated multi-position diverter directs the item to the appropriate bin. The system is a work in progress, and the performance figures below have not yet been benchmarked.
 
 ## Accomplishments & Innovation Awards
-- **$4,500 in Innovation Awards:** Awarded top honors across collegiate entrepreneurship and engineering competitions, including the **5th Annual Battle of the Bronx** ($2,000 Third Place & $1,000 Fan Favorite) and Manhattan University innovation challenges.
-- **Intellectual Property:** Patent application filed and currently patent-pending for the mechanical diversion architecture, optical classification integration, and point-of-disposal intake mechanism.
-- **Functional Proof of Concept:** Built and validated working hardware prototypes demonstrating real-time distinction between paper products and plastic containers with zero manual intervention.
+- **$4,500 in Innovation Awards:** Awarded across collegiate entrepreneurship and engineering competitions, including the **5th Annual Battle of the Bronx** ($2,000 Third Place & $1,000 Fan Favorite) and Manhattan University innovation challenges.
+- **Benchtop Proof of Concept:** Built two benchtop prototypes that use a HuskyLens AI camera to distinguish paper products from plastic containers and drive servo-actuated diverters.
 
 <table align="center">
   <tr>
@@ -33,11 +32,11 @@ According to EPA and municipal data, over 25% of recyclable material is sent to 
 
 | Dimension | Specification |
 |---|---|
-| Classification Speed | Real-time optical inference (< 500 ms) |
-| Target Sorting Streams | Landfill, Paper & Cardboard, Plastic Recyclables |
-| Microcontroller Architecture | Distributed processing (HuskyLens / Raspberry Pi 4 + Arduino Uno) |
-| Actuation Mechanism | Precision PWM-driven high-torque servos with custom 3D-printed diverter flippers |
-| Enclosure Integration | Modular drop-in intake unit compatible with standard commercial dual/triple receptacles |
+| Classification speed | Not yet benchmarked |
+| Target sorting streams | Landfill, Paper & Cardboard, Plastic Recyclables |
+| Controller architecture | Prototype v1: HuskyLens + Arduino Uno. Planned v2: Raspberry Pi 4 + Arduino Uno |
+| Actuation mechanism | PWM-driven servos with 3D-printed diverter flippers |
+| Enclosure integration | Designed as a modular drop-in intake unit for standard dual/triple receptacles |
 
 ## Contents
 - [Team & Multidisciplinary Leadership](#team--multidisciplinary-leadership)
@@ -45,7 +44,7 @@ According to EPA and municipal data, over 25% of recyclable material is sent to 
 - [System Architecture & Embedded Control](#system-architecture--embedded-control)
 - [Next-Generation Prototype CAD](#next-generation-prototype-cad)
 - [Future Roadmap](#future-roadmap)
-- [Intellectual Property Notice](#intellectual-property-notice)
+- [Notice](#notice)
 
 ## Team & Multidisciplinary Leadership
 NeoSorter was co-founded by engineering and business students at Manhattan University. As **Co-Founder & Head of Electrical & Computer Engineering**, Daniel Rawdah led the technical division and organized the startup into three functional pillars:
@@ -61,11 +60,11 @@ NeoSorter was co-founded by engineering and business students at Manhattan Unive
 </p>
 
 - **Electrical & Computer Engineering:** Led by Daniel Rawdah; responsible for sensor selection, embedded Arduino/Raspberry Pi programming, vision model training, power management, and PCB schematic design.
-- **Mechanical Engineering:** Responsible for full-scale chassis design, finite element stress testing on diverter hinges, 3D printing rapid prototyping, and bin volume optimization.
-- **Business & Operations:** Responsible for financial modeling, competition pitches, customer discovery interviews with university facilities managers, and grant proposals.
+- **Mechanical Engineering:** Responsible for chassis design, diverter hinge design, 3D-printed rapid prototyping, and bin volume optimization.
+- **Business & Operations:** Responsible for financial modeling, competition pitches, community and customer outreach, and grant proposals.
 
 ## Proof of Concept Hardware
-To validate the autonomous point-of-disposal sorting concept, two functional benchtop prototypes were built and demonstrated using an Arduino Uno, HuskyLens AI camera, high-torque servos, and custom 3D-printed parts:
+To explore the point-of-disposal sorting concept, two benchtop prototypes were built and demonstrated using an Arduino Uno, a HuskyLens AI camera, servos, and custom 3D-printed parts:
 
 <table align="center">
   <tr>
@@ -81,13 +80,13 @@ To validate the autonomous point-of-disposal sorting concept, two functional ben
 </table>
 
 ## System Architecture & Embedded Control
-NeoSorter employs a decoupled "brain and muscle" hardware topology to ensure reliable real-time sensor processing without delaying mechanical actuation:
+NeoSorter uses a decoupled "brain and muscle" topology so sensor processing does not delay mechanical actuation:
 
-- **Intelligent Vision ("The Brain"):** Prototype v1 utilizes a **HuskyLens AI camera** trained on material surface textures and shapes. v2 incorporates an onboard **Raspberry Pi 4** running a lightweight, custom-quantized **YOLO** model for broader multi-class classification and robustness against crumpled or soiled containers.
-- **Embedded Motor Control ("The Muscle"):** An **Arduino Uno** handles closed-loop PWM servo actuation, intake limit switches, and LCD user feedback displays, communicating with the vision computer over a lightweight serial protocol.
+- **Vision ("The Brain"):** Prototype v1 uses a **HuskyLens AI camera** trained on material surface textures and shapes. Version 2 is planned to use a **Raspberry Pi 4** running a lightweight YOLO model for broader multi-class classification; model optimization and benchmarking are still to be done.
+- **Motor control ("The Muscle"):** An **Arduino Uno** drives the servos with PWM and communicates with the vision computer over a serial link.
 
 ## Next-Generation Prototype CAD
-Following successful benchtop testing, the team engineered a modular standalone receptacle enclosure:
+Following benchtop testing, the team designed a modular standalone receptacle enclosure:
 
 <p align="center">
   <img width="260" alt="3D CAD rendering of the NeoSorter dual-stream receptacle enclosure" src="NeoSorter_Portfolio_Assets/images/fig6_circuitry_breadboard.png" /><br />
@@ -95,9 +94,11 @@ Following successful benchtop testing, the team engineered a modular standalone 
 </p>
 
 ## Future Roadmap
-- **Custom KiCAD PCB:** Consolidating breadboard prototyping into an integrated, surface-mount control board with onboard buck regulators and motor drivers.
-- **Multi-Sensor Fusion:** Adding inductive metal detection and weight cells to prevent optical misclassifications of composite packaging (e.g., foil-lined coffee cups).
-- **Campus Pilot Deployment:** Installing full-scale NeoSorter intake prototypes in high-traffic student dining centers at Manhattan University for campus-wide sorting in Spring 2027.
+- **Benchmark the system:** Measure classification accuracy and end-to-end latency on a labeled test set.
+- **Raspberry Pi 4 + YOLO (v2):** Train, optimize, and evaluate a lightweight YOLO model for multi-class classification.
+- **Custom KiCAD PCB:** Consolidate breadboard prototyping into an integrated control board with onboard regulators and motor drivers.
+- **Multi-sensor fusion:** Add inductive metal detection and weight cells to reduce optical misclassifications of composite packaging (e.g., foil-lined coffee cups).
+- **Campus pilot:** Plan full-scale intake prototypes in high-traffic dining areas at Manhattan University, targeted for Spring 2027.
 
-## Intellectual Property Notice
-*Notice: The mechanical design, deflection flipper architecture, optical classification pipeline, and integrated intake geometry described herein are the proprietary intellectual property of NeoSorter Engineering and are subject to pending patent protection. This repository serves as a public portfolio demonstration of engineering leadership and prototyping milestones.*
+## Notice
+This repository is a public portfolio demonstration of engineering leadership and prototyping milestones for NeoSorter Engineering. The designs described here are the work of the NeoSorter team.
